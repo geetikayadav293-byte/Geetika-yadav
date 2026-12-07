@@ -102,6 +102,6 @@ Contact: s26cseu3448@bennett.edu.in
 
 ## Project links
 
-- Milestone 2 animated video: _add link_
-- Final presentation: _add link_
-- Blog: _add link_
+- Milestone 2 animated video: https://youtu.be/nR_zqox5q8g
+- Final presentation: https://youtu.be/nR_zqox5q8g
+- Blog: https://lnkd.in/p/dp-uSmvn
